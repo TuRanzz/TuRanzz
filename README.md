@@ -19,7 +19,8 @@
 
 汉化包免费维护。如果它帮你省去了啃韩文 / 英文的麻烦，可以在爱发电支持这个项目：
 
-- **爱发电主页**：（待填写你的爱发电主页链接，例如 `https://afdian.com/a/你的ID`）
+- **爱发电主页**：[ifdian.net/a/TRzhizhang_FANGUARD](https://ifdian.net/a/TRzhizhang_FANGUARD)
+- **GitHub 主页**：<https://github.com/TuRanzz>
 
 ---
 
